@@ -11,5 +11,5 @@ This is the first sprint state of the board:
 Every task contains different parts such as: description (user story), story point, priority and acceptance criteria.
 This is an example:
 <img width="1166" height="705" alt="image" src="https://github.com/user-attachments/assets/10df71e2-4448-4404-996e-0eb617035139" />
-The task may contains the steps to achieve the goal.
+The task may contain the steps to achieve the goal.
 <img width="1185" height="701" alt="image" src="https://github.com/user-attachments/assets/7daa6ea4-de05-48a4-aa9c-e640cc61fad3" />
