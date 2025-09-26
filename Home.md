@@ -7,11 +7,6 @@ MongoDB Atlas as database, Nodejs as programming language, Jest and Postman as t
 The purpose of the REST API is to expose some summarization and creation operations on weather data on a Mongodb. Operations include: hottest city of a specific city on a specific date, a province's average temperature on specific date, summary (min, max, average) of a city on a date range, store a record on database.
 # Project Vision & High-Level Scope
 
-**Objective:** Articulate the core purpose and main features of your Weather Data API.
-
-**Tool:** A simple document (Google Doc, Notion page, or markdown file).
-
----
 
 ### 1. Project Title
 **Simple weather API project**
