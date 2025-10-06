@@ -9,7 +9,8 @@ The format general of tests is like following:
           expect(object).not.toBe(null);//assertions
           
   }
-  afterAll(fn_teardown_operations)```
+  afterAll(fn_teardown_operations)
+```javascript
 For example the following is test unit for service functions:
 
 `const temperature = require("../models/temperature");
