@@ -2,16 +2,16 @@
 Unit and integration tests are done by Jest library.
 For every test object i.e. controller, service or dao there is a corresponding test file. For example, weather.service.js has a test file named weather.service.test.js.
 The format general of tests is like following:
-  beforeAll(fn_setup_operations);
+  `beforeAll(fn_setup_operations);
   test('test description', () => {
           test_operations;
           expect(object).not.toBe(null);//assertions
           
   }
-  afterAll(fn_teardown_operations)
+  afterAll(fn_teardown_operations)`
 For example the following is test unit for service functions:
 
-const temperature = require("../models/temperature");
+`const temperature = require("../models/temperature");
 beforeAll(async () => {
     mongoServer = await MongoMemoryServer.create();
     await mongoose.connect(mongoServer.getUri(), {
@@ -51,4 +51,4 @@ beforeAll(async () => {
   catch(error){
     console.log(error);
   }
-});
+});`
