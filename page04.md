@@ -12,7 +12,7 @@ The format general of tests is like following:
   afterAll(fn_teardown_operations)
   ```
 For example the following is test unit for service functions:
-
+```javascript
 const temperature = require("../models/temperature");
 beforeAll(async () => {
     mongoServer = await MongoMemoryServer.create();
@@ -54,3 +54,4 @@ beforeAll(async () => {
     console.log(error);
   }
 });
+```
