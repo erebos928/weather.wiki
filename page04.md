@@ -13,7 +13,7 @@ The format general of tests is like following:
   ```javascript
 For example the following is test unit for service functions:
 
-`const temperature = require("../models/temperature");
+const temperature = require("../models/temperature");
 beforeAll(async () => {
     mongoServer = await MongoMemoryServer.create();
     await mongoose.connect(mongoServer.getUri(), {
@@ -53,4 +53,4 @@ beforeAll(async () => {
   catch(error){
     console.log(error);
   }
-});`
+});
